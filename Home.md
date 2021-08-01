@@ -24,4 +24,4 @@ A future release will also incorporate more custom trees, to represent a wider r
 - [TerraPlusPlus: Improved Common Datasets Add-on](https://github.com/DavixDevelop/terracommondatasets) [**REQUIRED**]
 
 ### Attribution and build instructions
-Attribution statements about the used resources/datasets can be found [here](https://github.com/DavixDevelop/terracustomtreerepo/wiki/Attribution), and the build instructions [here](https://github.com/DavixDevelop/terracustomtreerepo/wiki/Build-Instructions).
+Attribution statements about the used resources can be found [here](https://github.com/DavixDevelop/terracustomtreerepo/wiki/Attribution), and the build instructions [here](https://github.com/DavixDevelop/terracustomtreerepo/wiki/Build-Instructions).
